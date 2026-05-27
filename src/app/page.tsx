@@ -304,7 +304,7 @@ export default function LandingPage() {
       imageAlt="Google Maps location of AMG Barbershop"
       mediaAnimation="opacity"
       mediaPosition="right"
-      inputPlaceholder="Enter your preferred time & date"
+      inputPlaceholder="Enter preferred booking date and time (e.g., 2/15 at 3 PM)"
       buttonText="Request Booking"
       termsText="By clicking Request Booking you're confirming that you agree with our Terms and Conditions. You can also reach us via Instagram."
       onSubmit={(email) => console.log(email)}
